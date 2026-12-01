@@ -1,6 +1,21 @@
 # Updates
 
 
+# (NEW) Thinkpad Arch Configurations
+
+As a daily driver, I made new Thinkpad Arch Configurations.
+
+- WindowMaker Configuration Files included
+- i3 Configuration files included
+
+Somehow, WindowMaker has become my new window manager choice tbh, since it
+just works, and looks nice to the thinkpad. Don't judge my files organization
+on it, since it is tbh messy, which I should do a good job, which will be 
+improved.
+
+
+
+
 ## I would not use the next-gen-dot-manager-ultimate branch 
 
 Right now, that branch is completely unstable, and it is likely that this branch
