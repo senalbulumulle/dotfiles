@@ -7,6 +7,12 @@
 Welcome to Senal's dotfiles repository, the official repository 
 of typical Senal's habitat. Work Smarter Always and Not Harder
 
+# (NEW) Thinkpad Arch Configurations
+
+As a daily driver, I made new Thinkpad Arch Configurations.
+
+- WindowMaker Configuration Files included
+- i3 Configuration files included
 
 
 # (NEW) CONFIG FOLDERS PORTED FROM (v111) branch coming soon
