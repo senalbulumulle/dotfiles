@@ -13,6 +13,9 @@ just works, and looks nice to the thinkpad. Don't judge my files organization
 on it, since it is tbh messy, which I should do a good job, which will be 
 improved.
 
+However, the WindowMaker configurations will be improved when it comes
+to the aesthetics of window maker, otherwise, it will just be stock
+
 
 
 
