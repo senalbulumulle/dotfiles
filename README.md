@@ -15,7 +15,9 @@ As a daily driver, I made new Thinkpad Arch Configurations.
 - i3 Configuration files included
 
 Somehow, WindowMaker has become my new window manager choice tbh, since it
-just works, and looks nice to the thinkpad. 
+just works, and looks nice to the thinkpad. Don't judge my files organization
+on it, since it is tbh messy, which I should do a good job, which will be 
+improved.
 
 # (NEW) CONFIG FOLDERS PORTED FROM (v111) branch coming soon
 
