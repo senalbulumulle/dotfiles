@@ -7,6 +7,13 @@
 Welcome to Senal's dotfiles repository, the official repository 
 of typical Senal's habitat. Work Smarter Always and Not Harder
 
+
+# (AHHH) The file hierachy is completely disorganized
+For me tbh, this version of the dotfiles update is heavily disorganized.
+and it is true.... which I'm definitely doing to work on that on the new
+updates on the dotfiles.
+
+
 # (NEW) Thinkpad Arch Configurations
 
 As a daily driver, I made new Thinkpad Arch Configurations.
