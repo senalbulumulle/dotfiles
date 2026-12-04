@@ -29,6 +29,7 @@ improved.
 However, the WindowMaker configurations will be improved when it comes
 to the aesthetics of window maker, otherwise, it will just be stock
 
+For the editor of choice on the terminal, it is neovim and micro. 
 
 # (NEW) CONFIG FOLDERS PORTED FROM (v111) branch coming soon
 
