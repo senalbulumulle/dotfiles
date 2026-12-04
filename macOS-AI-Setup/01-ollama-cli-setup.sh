@@ -1,1 +1,1 @@
-brew install ollama
+brew install ollama			## installs ollama
