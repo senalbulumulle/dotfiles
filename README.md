@@ -8,6 +8,16 @@ Welcome to Senal's dotfiles repository, the official repository
 of typical Senal's habitat. Work Smarter Always and Not Harder
 
 
+
+# (NEW) noil-i3 configuration
+
+Yes, you heard that right. noil-i3, basically i3 forked but completely
+fluid, animated, and modernized while still having i3 functionality. 
+
+Coming soon to the public: 
+
+[https://github.com/noil-industries]
+
 # (NEW) Thinkpad Arch Configurations
 
 As a daily driver, I made new Thinkpad Arch Configurations.
