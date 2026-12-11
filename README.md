@@ -8,18 +8,13 @@ Welcome to Senal's dotfiles repository, the official repository
 of typical Senal's habitat. Work Smarter Always and Not Harder
 
 
-# (AHHH) The file hierachy is completely disorganized
-For me tbh, this version of the dotfiles update is heavily disorganized.
-and it is true.... which I'm definitely doing to work on that on the new
-updates on the dotfiles.
-
-
 # (NEW) Thinkpad Arch Configurations
 
 As a daily driver, I made new Thinkpad Arch Configurations.
 
 - WindowMaker Configuration Files included
 - i3 Configuration files included
+- (NEW) noil-i3 configuration files coming soon
 
 Somehow, WindowMaker has become my new window manager choice tbh, since it
 just works, and looks nice to the thinkpad. Don't judge my files organization
