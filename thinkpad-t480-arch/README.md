@@ -1,0 +1,11 @@
+# Wonderful ThinkPad-T480-Arch Config
+
+
+This sub-repository contains all my configurations for the ThinkPad-T480 with
+Arch Linux.
+
+
+
+## Features
+
+- complete modified i3 config (a.k.a NOIL-i3) config
