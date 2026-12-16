@@ -1,6 +1,13 @@
 # Updates
 
 
+# (NEW) Introducing noil-i3
+Yes, you heard that right, noil-i3 is finally released to 
+the public. noil-i3 is a fork of i3. It is available on Github
+
+[https://github.com/noil-industries/noil-i3]
+
+
 # (NEW) Thinkpad Arch Configurations
 
 As a daily driver, I made new Thinkpad Arch Configurations.
