@@ -10,3 +10,11 @@ Arch Linux.
 
 - complete modified i3 config (a.k.a NOIL-i3) config
 - dynamic settings TUI for switching features in my config (still in the works)
+
+
+
+## installing this dots
+
+```shell
+sh install-bin.sh
+```
