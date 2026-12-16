@@ -9,3 +9,4 @@ Arch Linux.
 ## Features
 
 - complete modified i3 config (a.k.a NOIL-i3) config
+- dynamic settings TUI for switching features in my config (still in the works)
