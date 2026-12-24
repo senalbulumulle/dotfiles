@@ -14,9 +14,9 @@ of typical Senal's habitat. Work Smarter Always and Not Harder
 Yes, you heard that right. noil-i3, basically i3 forked but completely
 fluid, animated, and modernized while still having i3 functionality. 
 
-Coming soon to the public: 
+Available now on GitHub
 
-[https://github.com/noil-industries]
+[https://github.com/noil-industries/noil-i3]
 
 # (NEW) Thinkpad Arch Configurations
 
