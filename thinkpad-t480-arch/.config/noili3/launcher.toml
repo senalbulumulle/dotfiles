@@ -1,0 +1,41 @@
+[appearance]
+theme = "dark"
+accent_color = "#4A9EFF"
+background_opacity = 0.78
+background_blur = true
+blur_radius = 48
+font_family = "Inter"
+icon_size = 80
+corner_radius = 16
+show_labels = true
+
+[layout]
+fullscreen = true
+preserve_i3bar = true
+show_favorites = true
+show_keyboard_hints = true
+columns = "auto"
+spacing = 32
+horizontal_margin = 100
+
+[animations]
+enabled = true
+reduced_motion = false
+opening_duration = 250
+closing_duration = 180
+hover_duration = 120
+selection_duration = 160
+stagger_delay = 12
+spring_selection = true
+
+[search]
+fuzzy_matching = true
+search_descriptions = true
+search_keywords = true
+usage_ranking = false
+
+[performance]
+hardware_acceleration = true
+icon_cache = true
+background_cache = true
+adaptive_quality = true
